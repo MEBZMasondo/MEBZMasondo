@@ -1,15 +1,20 @@
-# About Me
 
-- 🖥️ Computer Science & Information Technology
-- 🌱 Currently learning Software Engineering and AI
+<h2>About Me</h2>
 
-## INTERESTS
+<p>
+  🖥️ Computer Science & Information Technology &nbsp; | &nbsp;
+  🌱 Learning Software Engineering & AI
+</p>
 
-- 🌐 Web Development
-- 📱 Mobile Development
-- ⚙️ Building with:
+<h2>Interests</h2>
 
- ## TECH STACK
+<p>
+  🌐 Web Development &nbsp; | &nbsp;
+  📱 Mobile Development &nbsp; | &nbsp;
+  ⚙️ Software Development
+</p>
+
+<h2>Tech Stack</h2>
 
 <p align="left">
   <img src="./assets/icons/java-original.svg" width="40" alt="Java" />
