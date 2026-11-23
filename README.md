@@ -4,6 +4,7 @@
 <p>
   🖥️ Computer Science & Information Technology &nbsp; | &nbsp;
   🌱 Learning Software Engineering & AI
+  ⚙️ Software Development
 </p>
 
 <h2>Interests</h2>
@@ -11,7 +12,7 @@
 <p>
   🌐 Web Development &nbsp; | &nbsp;
   📱 Mobile Development &nbsp; | &nbsp;
-  ⚙️ Software Development
+  ⚙️ Desktop Development
 </p>
 
 <h2>Tech Stack</h2>
