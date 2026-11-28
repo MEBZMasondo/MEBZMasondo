@@ -2,7 +2,7 @@
 <!-- PROFILE BANNER -->
 
 <p align="center">
-  <img src="./assets/images/banner1.svg"
+  <img src="./images/banner1.png"
        width="100%"
        alt="Profile Banner" />
 </p>
