@@ -1,11 +1,22 @@
-HEADER BANNER HERE - TODO
+
+<!-- PROFILE BANNER -->
+
+<p align="center">
+  <img src="./assets/images/banner1.svg"
+       width="100%"
+       alt="Profile Banner" />
+</p>
+
+<!-- ABOUT ME -->
 
 <h2>About Me</h2>
 
 <p>
   🖥️ Computer Science & Information Technology &nbsp; | &nbsp;
-  🌱 Learning Software Engineering/Development & AI &nbsp; | &nbsp;
+  🌱 Learning Software Engineering/Development & AI
 </p>
+
+<!-- INTERESTS -->
 
 <h2>Interests</h2>
 
@@ -15,6 +26,8 @@ HEADER BANNER HERE - TODO
   🖥️ Desktop Development
 </p>
 
+<!-- TECHNOLOGY STACK -->
+
 <h2>Tech Stack</h2>
 
 <p align="left">
@@ -23,4 +36,3 @@ HEADER BANNER HERE - TODO
   <img src="./assets/icons/angular-original.svg" width="40" alt="Angular" />
   <img src="./assets/icons/flutter-original.svg" width="40" alt="Flutter" />
 </p>
-
