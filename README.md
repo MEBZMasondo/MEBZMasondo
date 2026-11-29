@@ -36,3 +36,12 @@
   <img src="./assets/icons/angular-original.svg" width="40" alt="Angular" />
   <img src="./assets/icons/flutter-original.svg" width="40" alt="Flutter" />
 </p>
+
+<!-- TOOL STACK -->
+
+<h2>Tools</h2>
+
+<p align="left">
+  <img src="./assets/icons/git-original.svg" width="40" alt="Java" />
+</p>
+
