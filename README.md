@@ -2,7 +2,7 @@
 <!-- PROFILE BANNER -->
 
 <p align="center">
-  <img src="./images/banner2.png"
+  <img src="./images/github-banner-cropped.png"
        width="100%"
        alt="Profile Banner" />
 </p>
