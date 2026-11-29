@@ -42,6 +42,9 @@
 <h2>Tools</h2>
 
 <p align="left">
-  <img src="./assets/icons/git-original.svg" width="40" alt="Java" />
+  <img src="./assets/icons/ubuntu-original.svg" width="40" alt="Ubuntu" />
+  <img src="./assets/icons/intellij-original.svg" width="40" alt="Intellij" />
+  <img src="./assets/icons/git-original.svg" width="40" alt="Git" />
+  <img src="./assets/icons/ollama-original.svg" width="40" alt="Ollama" /> 
 </p>
 
