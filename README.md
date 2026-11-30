@@ -24,13 +24,17 @@
 
 <!-- TECHNOLOGY STACK -->
 
-<h2>Tech Stack</h2>
+<h2>Tech Stack And Tools</h2>
 
 <p align="left">
   <img src="./assets/icons/java-original.svg" width="40" alt="Java" />
   <img src="./assets/icons/spring-original.svg" width="40" alt="Spring Boot" />
   <img src="./assets/icons/angular-original.svg" width="40" alt="Angular" />
   <img src="./assets/icons/flutter-original.svg" width="40" alt="Flutter" />
+  |
+  <img src="./assets/icons/intellij-original.svg" width="40" alt="Intellij" />
+  <img src="./assets/icons/git-original.svg" width="40" alt="Git" />
+  <img src="./assets/icons/ollama-original.svg" width="40" alt="Ollama" /> 
 </p>
 
 <!-- TOOL STACK -->
