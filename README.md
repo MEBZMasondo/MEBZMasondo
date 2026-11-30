@@ -14,9 +14,7 @@
   🌱 Learning Software Engineering/Development & AI
 </p>
 
-<!-- INTERESTS -->
-
-<h2>Interests</h2>
+<!-- INTERESTS <h2>Interests</h2> -->
 
 <p>
   🌐 Web Development &nbsp; | &nbsp;
@@ -37,12 +35,14 @@
 
 <!-- TOOL STACK -->
 
+
+<!--
 <h2>Tools</h2>
 
 <p align="left">
-  <img src="./assets/icons/ubuntu-original.svg" width="40" alt="Ubuntu" />
   <img src="./assets/icons/intellij-original.svg" width="40" alt="Intellij" />
   <img src="./assets/icons/git-original.svg" width="40" alt="Git" />
   <img src="./assets/icons/ollama-original.svg" width="40" alt="Ollama" /> 
+  <img src="./assets/icons/maven-original.svg" width="40" alt="Maven" /> 
 </p>
-
+-->
